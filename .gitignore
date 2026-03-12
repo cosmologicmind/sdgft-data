@@ -1,0 +1,21 @@
+# GWOSC strain data — gesamtes Verzeichnis ausschließen (19GB HDF5, öffentlich auf gwosc.org)
+gwosc.org/
+
+# External datasets — NOT redistributable, use download_data.sh
+pantheon_plus/
+sparc/
+bao/
+
+# Planetary ephemeris binaries (öffentlich von JPL/NASA, .bsp = SPICE-Kernels)
+Planetary Orbits & Ephemerides/*.bsp
+Planetary Orbits & Ephemerides/*.pdf
+Planetary Orbits & Ephemerides/*.mrg
+
+# Generic large binary formats
+**/*.hdf5
+**/*.h5
+**/*.gwf
+
+# OS
+.DS_Store
+Thumbs.db

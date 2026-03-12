@@ -1,0 +1,12 @@
+-rw-rw-r-- 1     4600 naif  119741440 Sep  3  2013 de430.bsp
+-rw-rw-r-- 1     4600 naif 1436796928 Sep  3  2013 de431_part-1.bsp
+-rw-rw-r-- 1     4600 naif 1871023104 Sep  3  2013 de431_part-2.bsp
+-rw-rw-r-- 1     4600 naif   10895360 May  1  2014 de432s.bsp
+-rw-rw-r-- 1     4600 naif  119769088 Jan  7  2019 de435.bsp
+-rw-rw-r-- 1     4600 naif  119769088 Aug 28  2019 de438.bsp
+-rw-rw-r-- 1 bsemenov naif  119799808 Dec 21  2020 de440.bsp
+-rw-rw-r-- 1 bsemenov naif   32726016 Dec 21  2020 de440s.bsp
+-rw-rw-r-- 1 bsemenov naif 1651119104 Dec 21  2020 de441_part-1.bsp
+-rw-rw-r-- 1 bsemenov naif 1656830976 Dec 21  2020 de441_part-2.bsp
+-rw-r--r-- 1 bsemenov naif  119771136 Feb  6 09:36 de442.bsp
+-rw-r--r-- 1 bsemenov naif   32701440 Feb  6 09:36 de442s.bsp
